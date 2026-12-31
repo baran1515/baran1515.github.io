@@ -1,4 +1,4 @@
-/* Baran Koç — Gömülü Yazılım Geliştirici Portfolyosu */
+/* Baran Koç — Gömülü Yazılım Geliştirici | Stajyer Adayı Portfolyosu */
 
 // 1. Mobil menü
 const navToggle = document.getElementById('navToggle');
@@ -115,7 +115,7 @@ bindSim({
   attr: 'sitl-mode', datasetKey: 'sitlMode',
   allClasses: ['mode-clean', 'mode-delay', 'mode-loss'],
   modes: {
-    clean: { svgClass: 'mode-clean', badge: 'TEMİZ AĞ', text: 'Ubuntu üzerinde ArduPilot SITL ve yer birimleri ROS 2 / DDS üzerinden UDP/TCP ile düşük gecikmeli haberleşiyor.' },
+    clean: { svgClass: 'mode-clean', badge: 'TEMİZ AĞ', text: 'Ubuntu üzerinde ArduPilot SITL ve yer birimleri ROS 2 / DDS üzerinden UDP ile düşük gecikmeli haberleşiyor.' },
     delay: { svgClass: 'mode-delay', boxState: 'is-warn', badge: 'YAPAY GECİKME', text: 'Gecikme enjeksiyonu altında veri akışı ve zamanlama davranışı gerçek zamanlı analiz ediliyor.' },
     loss:  { svgClass: 'mode-loss', boxState: 'is-danger', badge: 'PAKET KAYBI TESTİ', text: 'Paket kaybı senaryolarında haberleşme sürekliliği donanım riski olmadan test ediliyor.' }
   }
