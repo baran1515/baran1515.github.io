@@ -11,6 +11,7 @@
   <meta property="og:url" content="https://baran1515.github.io/">
   <meta property="og:type" content="website">
   <meta name="theme-color" content="#050911">
+  <link rel="manifest" href="/manifest.json">
   <meta name="robots" content="index, follow">
   <meta name="author" content="Baran Koç">
   <meta name="twitter:card" content="summary_large_image">
@@ -1226,6 +1227,7 @@ main { padding: 3rem 0 2rem; }
           <li>MAVLink protokolü üzerinde çift yönlü telemetri ve görev verisi akışını yapılandırdım.</li>
           <li>433 MHz ve 915 MHz bantlarında simülasyon ve kısa menzil doğrulama testleri yaptım; MAVLink <code>seq</code> boşluklarından paket kaybı analizi ve RSSI/SNR takibi kurguladım.</li>
           <li>Mekanik ve yazılım ekipleriyle uçuş kontrolcüsü–yer istasyonu arayüz gereksinimlerini belirleyip entegrasyon testlerini yürüttüm.</li>
+          <li>Depoya sentetik 433/868/915 MHz kanal simülatörü, anten/güç ödünleşim hesabı, görev kontrolcüsü ve HTML/SVG rapor hattı ekledim.</li>
         </ul>
       </div>
     </div>
@@ -1297,6 +1299,7 @@ main { padding: 3rem 0 2rem; }
           <li>STM32 uçuş bilgisayarından alınan GPS, ivmeölçer ve barometre verilerini RF link için paketledim.</li>
           <li>Uzun menzilli RF modüllerle verileri yer istasyonuna <strong>10 Hz</strong> frekansında aktardım.</li>
           <li>Ham telemetri baytlarını anlık ayrıştırıp (parsing) görselleştiren Python haberleşme modülünü geliştirdim.</li>
+          <li>Depoya SPSC halka tampon (ring buffer), <code>sensor_health</code> arıza kilitleme modülü, anomali kontrolleri ve HTML/SVG raporlayıcı ekledim (simülatör verisi).</li>
         </ul>
       </div>
     </div>
@@ -1372,6 +1375,7 @@ main { padding: 3rem 0 2rem; }
           <li>Ubuntu Linux üzerinde ROS 2, DDS ve ArduPilot SITL entegrasyonunu kurdum.</li>
           <li>Araç–yer birimleri arasındaki UDP veri paketlerini gerçek zamanlı analiz ettim.</li>
           <li>Yapay gecikme ve paket kaybı senaryolarında haberleşme sürekliliğini koruyan akış optimizasyonlarını denedim.</li>
+          <li>Depoya sentetik Gilbert-Elliott kanal modeli, <code>qos_advisor.py</code> profil önericisi, <code>batch_compare.py</code> karşılaştırma aracı ve HTML/SVG raporlayıcı ekledim.</li>
         </ul>
       </div>
     </div>

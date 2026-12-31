@@ -1,0 +1,17 @@
+{
+  "name": "Baran Koç — Gömülü Yazılım Geliştirici | Stajyer Adayı",
+  "short_name": "Baran Koç",
+  "description": "2027 Yaz Stajı adayı • Haberleşme, telemetri, otonom sistem simülasyonu ve sistem/ağ altyapısı projeleri.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#050911",
+  "theme_color": "#050911",
+  "lang": "tr",
+  "icons": [
+    {
+      "src": "/assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
