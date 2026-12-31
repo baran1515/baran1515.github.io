@@ -104,8 +104,8 @@ bindSim({
   attr: 'uav-mode', datasetKey: 'uavMode',
   allClasses: ['mode-433', 'mode-915', 'mode-rssi'],
   modes: {
-    '433': { svgClass: 'mode-433', badge: '433 MHz • MAVLINK', text: 'Uçuş kontrolcüsü ve QGroundControl arasında kararlı çift yönlü telemetri ve görev verisi akışı sahada doğrulandı.' },
-    '915': { svgClass: 'mode-915', boxState: 'is-warn', badge: '915 MHz • SAHA TESTİ', text: 'İki frekans bandında RSSI/SNR ölçümleri karşılaştırılarak <%2 paket kaybı sağlandı.' },
+    '433': { svgClass: 'mode-433', badge: '433 MHz • MAVLINK', text: 'Simülasyon ve kısa menzil doğrulama testleri; MAVLink seq boşluklarından paket kaybı analizi.' },
+    '915': { svgClass: 'mode-915', boxState: 'is-warn', badge: '915 MHz • KISA MENZİL', text: 'Simülasyon ve kısa menzil doğrulama testleri; MAVLink seq boşluklarından paket kaybı analizi.' },
     rssi:  { svgClass: 'mode-rssi', badge: 'RSSI / SNR İZLEME', text: 'RSSI sinyal gücünü, SNR gürültü oranını ölçer; birlikte izlenerek link kalitesi optimize edildi.' }
   }
 });

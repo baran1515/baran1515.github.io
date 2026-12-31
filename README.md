@@ -4,7 +4,7 @@ Saf statik **HTML / CSS / JavaScript** portfolyo sitesi. Sunucu, PHP, MySQL veya
 
 ## İçerik
 - **A.D.S.A.S. Core** — Sürü İHA Dağıtık Haberleşme Mimarisi *(4 İHA mesh & yeniden görev dağıtım simülasyonu)*
-- **TEKNOFEST İHA Platformu** — Telemetri Haberleşme Mimarisi *(433/915 MHz MAVLink & RSSI/SNR simülasyonu, `<%2` paket kaybı)*
+- **TEKNOFEST İHA Platformu** — Telemetri Haberleşme Mimarisi *(433/915 MHz; simülasyon ve kısa menzil doğrulama testleri, MAVLink seq boşluklarından paket kaybı analizi)*
 - **Yüksek İrtifa Roket Sistemi (A3)** — Yer İstasyonu Veri Linki *(15.000 ft, 10 Hz STM32 → RF → Python ayrıştırıcı simüle telemetri önizlemesi)*
 - **SITL Otonom Uçuş ve Dağıtık Haberleşme Ortamı** *(Ubuntu, ROS 2/DDS, ArduPilot SITL, yapay gecikme/kayıp testi)*
 - **Kurumsal Ağ Topolojisi ve Güvenlik Segmentasyonu** *(3 departman VLAN, Inter-VLAN Routing, OSPF, ACL engeli, Wireshark)*
